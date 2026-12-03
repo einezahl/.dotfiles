@@ -5,3 +5,4 @@ export DATASET_ROOT_PATH="/Users/einezahl/sciebo - Reclik, Tom (08QXP2@rwth-aach
 
 alias phd="cd $HOME/obsidian/phd"
 alias venvBrownie='source ~/dev/crypto/brownie/venv/bin/activate'
+alias update="$HOME/.dotfiles/machine/update.sh"
